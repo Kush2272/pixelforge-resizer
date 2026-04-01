@@ -1,0 +1,32 @@
+{
+  "name": "resize",
+  "version": "1.0.0",
+  "description": "Production-ready image and PDF resizer",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "test": "node -e \"console.log('No tests configured')\""
+  },
+  "keywords": [
+    "resize",
+    "image-resizer",
+    "pdf-resizer",
+    "express",
+    "sharp",
+    "pdf-lib"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1",
+    "helmet": "^8.1.0",
+    "morgan": "^1.10.1",
+    "multer": "^2.1.1",
+    "pdf-lib": "^1.17.1",
+    "sharp": "^0.34.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}

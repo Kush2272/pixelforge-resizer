@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SmartResize — Professional Image & PDF Optimization</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="glow-bg"></div>
+  
+  <main class="app-shell">
+    <header class="hero">
+      
+      <h1>Optimize & Resize <span class="text-gradient">Effortlessly.</span></h1>
+      <p class="subtitle">
+        High-fidelity processing for images and PDFs. Instant, secure, and right in your browser.
+      </p>
+    </header>
+
+    <section class="panel">
+      <form id="resizeForm" class="form">
+        <label id="dropzone" class="dropzone" for="fileInput">
+          <input id="fileInput" name="file" type="file" accept=".jpg,.jpeg,.png,.webp,.pdf" required />
+          <div class="dropzone-content">
+            <div class="icon-wrapper">
+              <i data-lucide="upload-cloud"></i>
+            </div>
+            <div class="text-stack">
+              <span class="dropzone-title">Click to upload or drag and drop</span>
+              <span id="selectedFile" class="dropzone-subtitle">JPG, PNG, WEBP or PDF (Max 25MB)</span>
+            </div>
+          </div>
+        </label>
+
+        <div class="grid">
+          <div class="field" id="imageModeField">
+            <label>Mode</label>
+            <div class="select-wrapper">
+              <select name="imageMode">
+                <option value="dimensions">Resize Dimensions</option>
+                <option value="compress">Optimization Only</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field" id="formatField">
+            <label>Output Format</label>
+            <div class="select-wrapper">
+              <select name="format">
+                <option value="jpeg">JPEG (Universal)</option>
+                <option value="png">PNG (Lossless)</option>
+                <option value="webp">WebP (Modern)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field" id="widthField">
+            <label>Width (px)</label>
+            <input name="width" type="number" placeholder="1200" />
+          </div>
+
+          <div class="field" id="heightField">
+            <label>Height (px)</label>
+            <input name="height" type="number" placeholder="800" />
+          </div>
+
+          <div class="field full-width" id="qualityField">
+            <div class="label-row">
+              <label>Quality</label>
+              <span id="qualityVal">80%</span>
+            </div>
+            <input name="quality" type="range" min="1" max="100" value="80" class="slider" />
+          </div>
+
+          <div class="field full-width hidden" id="scaleField">
+            <label>PDF Scale Factor</label>
+            <input name="scale" type="number" min="0.1" max="1" step="0.1" value="0.8" />
+          </div>
+        </div>
+
+        <button id="submitButton" type="submit" class="primary-btn">
+          <span>Process & Download</span>
+          <i data-lucide="arrow-right"></i>
+        </button>
+      </form>
+
+      <p id="status" class="status" aria-live="polite"></p>
+    </section>
+    
+    <footer class="footer">
+      <p>
+        Secure local processing. Your files never leave your device.
+        <br />
+        Made by Developer
+        <a id="developerLink" class="dev-link" href="https://www.linkedin.com/in/kushagraa-gupta-2349a7216/" target="_blank" rel="noopener noreferrer">Kush</a>
+      </p>
+    </footer>
+  </main>
+
+  <script src="./app.js"></script>
+  <script>lucide.createIcons();</script>
+</body>
+</html>
